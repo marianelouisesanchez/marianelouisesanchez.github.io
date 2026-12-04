@@ -1360,7 +1360,7 @@ img { max-width: 100%; display: block; }
 
 .modal-proj-title { font-family: var(--ff-display); font-size:26.4px; font-weight:500; color:var(--ivory); margin-bottom:10px; line-height:1.15; }
 .modal-proj-desc { font-size:14.08px; line-height:1.8; color: rgba(255,255,255,0.72); margin-bottom:8px; }
-modal-meta { display:flex; flex-direction:column; gap:6px; margin-bottom:8px; }
+.modal-meta { display:flex; flex-direction:column; gap:6px; margin-bottom:8px; }
 .modal-meta-item { display:flex; align-items:flex-start; gap:8px; font-size:12.8px; }
 .modal-meta-item .bi { color: rgba(255,255,255,0.25); font-size:14.08px; margin-top:1px; flex-shrink:0; }
 .modal-meta-key { font-weight:600; color: rgba(255,255,255,0.55); margin-right:4.8px; }
@@ -1376,7 +1376,7 @@ modal-meta { display:flex; flex-direction:column; gap:6px; margin-bottom:8px; }
 .proj-qr-text { margin:0; font-size:12px; letter-spacing:1px; color: rgba(255,255,255,0.82); }
 
 .proj-modal .modal-header { border-bottom:none; padding:10px 12px 0; position:absolute; top:0; right:0; z-index:10; }
-.proj-modal .btn-close { background-color: var(--white); border-radius:50%; opacity:0.8; width:24px; height:24px; padding:0; background-size:9px;}
+.proj-modal .btn-close { background-color: var(--white); border-radius:50%; opacity:0.8; width:24px; height:24px; padding:0; background-size:9px; }
 .proj-modal .btn-close:hover { opacity:1; }
 
 /* Project card preview image (injected dynamically) */
