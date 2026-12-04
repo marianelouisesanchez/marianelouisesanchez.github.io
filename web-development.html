@@ -143,6 +143,10 @@
                 <span class="lang-chip">JavaScript</span>
                 <span class="lang-chip">Bootstrap</span>
               </div>
+              <div class="proj-qr">
+                <img class="proj-qr-img" alt="QR code linking to this project" width="104" height="104">
+                <p class="proj-qr-text">Scan to see project</p>
+              </div>
               <a class="btn btn-outline-light rounded-pill proj-link-btn"
                 href="https://marianelouisesanchez.github.io/web-development/Bento_Box/" target="_blank"
                 rel="noopener noreferrer">
@@ -190,6 +194,10 @@
                 <span class="lang-chip">JSON</span>
                 <span class="lang-chip">Bootstrap</span>
               </div>
+              <div class="proj-qr">
+                <img class="proj-qr-img" alt="QR code linking to this project" width="104" height="104">
+                <p class="proj-qr-text">Scan to see project</p>
+              </div>
               <a class="btn btn-outline-light rounded-pill proj-link-btn"
                 href="https://marianelouisesanchez.github.io/web-development/JSON/" target="_blank"
                 rel="noopener noreferrer">
@@ -235,6 +243,10 @@
                 <span class="lang-chip">JavaScript</span>
                 <span class="lang-chip">JSON</span>
                 <span class="lang-chip">Bootstrap</span>
+              </div>
+              <div class="proj-qr">
+                <img class="proj-qr-img" alt="QR code linking to this project" width="104" height="104">
+                <p class="proj-qr-text">Scan to see project</p>
               </div>
               <a class="btn btn-outline-light rounded-pill proj-link-btn"
                 href="https://marianelouisesanchez.github.io/web-development/API/" target="_blank"
@@ -345,6 +357,22 @@
         showSlide(0);
       });
     }
+
+    document.querySelectorAll('.proj-modal').forEach(modal => {
+      const link = modal.querySelector('.proj-link-btn');
+      if (!link) return;
+      let qr = modal.querySelector('.proj-qr-img');
+      if (!qr) {
+        link.insertAdjacentHTML('beforebegin', `
+          <div class="proj-qr">
+            <img class="proj-qr-img" alt="QR code linking to this project" width="104" height="104">
+            <p class="proj-qr-text">Scan to see project</p>
+          </div>`);
+        qr = modal.querySelector('.proj-qr-img');
+      }
+      qr.src = 'https://api.qrserver.com/v1/create-qr-code/?size=500x500&margin=0&color=E3D8D9&bgcolor=4A1520&data='
+        + encodeURIComponent(link.href);
+    });
 
     setupSlideshow('modalBento', 'slideshowBento', ['55.png'], 'Bento Box project');
     setupSlideshow('modalJSON', 'slideshowJSON', ['56.png', '57.png', '58.png', '59.png'], 'JSON project');
